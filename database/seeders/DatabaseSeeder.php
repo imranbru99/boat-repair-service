@@ -241,5 +241,7 @@ Staff: yard-facing records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
